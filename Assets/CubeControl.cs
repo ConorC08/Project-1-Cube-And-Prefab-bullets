@@ -13,7 +13,7 @@ public class CubeControl : MonoBehaviour
     {
         if (Input.GetKey(KeyCode.UpArrow))
         {
-            transform.position += Vector3.forward * Time.deltaTime;
+            transform.position += Vector3.up * Time.deltaTime;
         }
     }
 }
